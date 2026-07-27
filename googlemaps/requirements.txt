@@ -1,0 +1,11 @@
+streamlit==1.31.1
+streamlit-folium==0.18.0
+folium==0.15.1
+geopy==2.4.1
+googlemaps
+langchain 
+langchain-community
+langchain-core
+python-dotenv 
+langchain-google-genai
+polyline
